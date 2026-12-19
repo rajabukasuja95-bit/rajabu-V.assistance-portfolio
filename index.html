@@ -2,55 +2,218 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rajabu | Virtual Assistant Portfolio</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #f8fafc; line-height: 1.6; }
-    header { padding: 48px 20px; text-align: center; background: #1e293b; }
-    header img { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 3px solid #38bdf8; }
-    main { max-width: 900px; margin: 0 auto; padding: 32px 20px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-    .card { background: #1e293b; border-radius: 12px; padding: 16px; }
-    .card img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
-    a.btn { display: inline-block; margin-top: 16px; padding: 10px 18px; background: #38bdf8; color: #0f172a; text-decoration: none; border-radius: 8px; font-weight: bold; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Rajabu Kasuja - Virtual Assistant, Administrative Support and Operations Support professional based in Tanzania.">
+<title>Rajabu Kasuja | Virtual Assistant & Administrative Support</title>
+<style>
+:root{--navy:#0f172a;--panel:#1e293b;--gold:#d6ad60;--white:#f8fafc;--muted:#cbd5e1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:var(--navy);color:var(--white);line-height:1.7}
+header{text-align:center;padding:50px 20px;background:var(--panel)}
+header img{width:145px;height:145px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+h1,h2,h3{line-height:1.3}
+header p,.muted{color:var(--muted)}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;padding:15px;background:#111c32}
+nav a{color:var(--white);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+main{max-width:1050px;margin:auto;padding:30px 20px}
+section{margin-bottom:45px}
+h2{color:var(--gold);border-bottom:1px solid #334155;padding-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--panel);padding:20px;border-radius:12px;border:1px solid #334155}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+.card h3{color:var(--gold)}
+.tag{display:inline-block;background:#334155;padding:5px 10px;border-radius:5px;margin:4px;font-size:13px}
+a{color:var(--gold)}
+a.btn{display:inline-block;margin:12px 5px;padding:11px 20px;background:var(--gold);color:var(--navy);text-decoration:none;border-radius:7px;font-weight:bold}
+a.btn:hover{background:#f0c979}
+.contact-card p{overflow-wrap:anywhere}
+footer{text-align:center;padding:25px 15px;background:var(--panel);color:var(--muted);font-size:14px}
+@media(max-width:600px){header{padding:40px 15px}main{padding:25px 15px}nav{gap:12px}}
+</style>
 </head>
 <body>
-  <header>
-    <img src="image/image/images/profile.jpg" alt="Rajabu Profile" />
-    <h1>Rajabu — Virtual Assistant</h1>
-    <p>Client Support • Operations &amp; Trade Workflow • Executive Assistance</p>
-    <a class="btn" href="#contact">Contact Me</a>
-  </header>
-  <main>
-    <h2>Work Samples &amp; Services</h2>
-    <div class="grid">
-      <div class="card">
-        <img src="image/image/images/client-service.jpg" alt="Client Service" />
-        <h3>Client Service</h3>
-        <p>Responsive inbox management, inquiries, and customer retention.</p>
-      </div>
-      <div class="card">
-        <img src="image/image/images/trade-workflow.jpg" alt="Trade Workflow" />
-        <h3>Trade Workflow</h3>
-        <p>Documentation, coordination, and structured daily reporting.</p>
-      </div>
-      <div class="card">
-        <img src="image/image/images/20261215_122415.jpg" alt="Operations Execution" />
-        <h3>Operations Execution</h3>
-        <p>Task tracking, scheduling, and reliable daily follow-ups.</p>
-      </div>
-      <div class="card">
-        <img src="image/image/images/20261215_122431.jpg" alt="Reporting &amp; Admin" />
-        <h3>Reporting &amp; Admin</h3>
-        <p>Organized records, summaries, and executive support.</p>
-      </div>
-    </div>
-    <section id="contact" style="margin-top:32px;">
-      <h2>Contact</h2>
-      <p>GitHub: rajabukasuja95-bit</p>
-    </section>
-  </main>
+
+<header>
+<img src="image/image/images/profile.jpg" alt="Rajabu Kasuja profile photo">
+<h1>Rajabu Kasuja</h1>
+<h3>Virtual Assistant | Administrative Support | Operations Support</h3>
+<p>Reliable administrative and client support for organized business operations.</p>
+<p>Dar es Salaam, Tanzania</p>
+<a class="btn" href="#contact">Contact Me</a>
+<a class="btn" href="#services">Explore My Services</a>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#skills">Skills</a>
+<a href="#portfolio">Work Samples</a>
+<a href="#training">Training</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a detail-oriented Virtual Assistant based in Dar es Salaam, Tanzania, with an interest in administrative support, customer service and business operations.</p>
+<p>I support organized workflows through accurate data entry, email communication, scheduling, documentation, online research and structured follow-ups.</p>
+<p>My approach focuses on attention to detail, confidentiality, clear communication and completing assigned tasks responsibly. I am interested in supporting businesses and international clients remotely.</p>
+</section>
+
+<section id="services">
+<h2>Services</h2>
+<div class="grid">
+<div class="card">
+<h3>Virtual Assistant Support</h3>
+<ul>
+<li>Email and inbox organization</li>
+<li>Calendar and appointment scheduling</li>
+<li>Online research</li>
+<li>Task tracking and follow-ups</li>
+</ul>
+</div>
+<div class="card">
+<h3>Administrative Support</h3>
+<ul>
+<li>Data entry and record keeping</li>
+<li>Document preparation</li>
+<li>Microsoft Word and Google Docs</li>
+<li>Excel and Google Sheets support</li>
+</ul>
+</div>
+<div class="card">
+<h3>Customer Support</h3>
+<ul>
+<li>Email and live chat support</li>
+<li>Customer inquiries and follow-ups</li>
+<li>Complaint handling</li>
+<li>Customer information organization</li>
+</ul>
+</div>
+<div class="card">
+<h3>Operations Support</h3>
+<ul>
+<li>Task coordination and tracking</li>
+<li>Workflow documentation</li>
+<li>Daily reporting and summaries</li>
+<li>Administrative process support</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Professional Skills</h2>
+<div class="card">
+<h3>Administrative & Communication</h3>
+<span class="tag">Email Management</span>
+<span class="tag">Data Entry</span>
+<span class="tag">Calendar Management</span>
+<span class="tag">Customer Support</span>
+<span class="tag">Online Research</span>
+<span class="tag">Documentation</span>
+<span class="tag">Task Coordination</span>
+<h3>Digital Tools</h3>
+<span class="tag">Google Workspace</span>
+<span class="tag">Microsoft 365</span>
+<span class="tag">Excel</span>
+<span class="tag">Google Sheets</span>
+<span class="tag">Slack</span>
+<span class="tag">Zoom</span>
+<span class="tag">Calendly</span>
+<span class="tag">HubSpot CRM</span>
+<span class="tag">Zendesk</span>
+<span class="tag">Freshdesk</span>
+<span class="tag">Intercom</span>
+<h3>Languages</h3>
+<p>Swahili — Native</p>
+<p>English — C1 Advanced</p>
+</div>
+</section>
+
+<section id="portfolio">
+<h2>Work Samples & Practical Projects</h2>
+<p class="muted">Examples of practical work, personal templates and job simulation activities demonstrating my approach to administrative and operational tasks.</p>
+<div class="grid">
+<div class="card">
+<img src="image/image/images/client-service.jpg" alt="Client service work sample">
+<h3>Client Service</h3>
+<p>Practical approach to customer inquiries, professional communication, request handling and follow-ups.</p>
+</div>
+<div class="card">
+<img src="image/image/images/trade-workflow.jpg" alt="Trade workflow work sample">
+<h3>Trade Workflow</h3>
+<p>A practical workflow focused on documentation, coordination, information organization and structured reporting.</p>
+</div>
+<div class="card">
+<img src="image/image/images/20261215_122415.jpg" alt="Operations execution work sample">
+<h3>Operations Execution</h3>
+<p>Task tracking, scheduling, prioritization and systematic follow-ups to support daily operations.</p>
+</div>
+<div class="card">
+<img src="image/image/images/20261215_122431.jpg" alt="Reporting and administration work sample">
+<h3>Reporting & Administration</h3>
+<p>Organized records, administrative documentation and clear summaries for effective task management.</p>
+</div>
+</div>
+</section>
+
+<section id="training">
+<h2>Professional Training & Job Simulations</h2>
+<div class="grid">
+<div class="card">
+<h3>Forage — Client Service Delivery</h3>
+<p>Completed a job simulation involving client request analysis, identifying suitable experts, preparing expert profiles and developing persuasive client pitches.</p>
+</div>
+<div class="card">
+<h3>Forage — Trainee Customer Field Technician</h3>
+<p>Completed a job simulation covering fibre installation concepts and fibre-optic fault troubleshooting.</p>
+</div>
+<div class="card">
+<h3>Forage — Partner Up PNC</h3>
+<p>Practical simulation focused on teamwork and problem-solving.</p>
+</div>
+</div>
+<p class="muted">These are training and job simulation activities. They are not presented as paid client employment.</p>
+</section>
+
+<section id="working">
+<h2>My Working Approach</h2>
+<div class="card">
+<ol>
+<li>Understand the task and expected outcome.</li>
+<li>Organize information and set priorities.</li>
+<li>Complete assigned work carefully and accurately.</li>
+<li>Review the result before submission.</li>
+<li>Provide clear updates and follow up when necessary.</li>
+</ol>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let's Work Together</h2>
+<div class="card contact-card">
+<p>I am open to remote opportunities in Virtual Assistance, Administrative Support, Customer Support and Operations Support.</p>
+<p><strong>Email:</strong> <a href="mailto:rajabukasuja95@gmail.com">rajabukasuja95@gmail.com</a></p>
+<p><strong>WhatsApp:</strong> <a href="https://wa.me/255749809118" target="_blank" rel="noopener noreferrer">+255 749 809 118</a></p>
+<p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/rajabu-kasuja-179921236/" target="_blank" rel="noopener noreferrer">View LinkedIn Profile</a></p>
+<p><strong>GitHub:</strong> <a href="https://github.com/rajabukasuja95-bit" target="_blank" rel="noopener noreferrer">View GitHub Profile</a></p>
+<a class="btn" href="mailto:rajabukasuja95@gmail.com">Send Me an Email</a>
+<a class="btn" href="https://wa.me/255749809118" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Rajabu Kasuja | Virtual Assistant & Administrative Support</p>
+<p>Dar es Salaam, Tanzania</p>
+</footer>
+
 </body>
 </html>
+
